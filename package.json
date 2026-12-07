@@ -1,0 +1,75 @@
+{
+  "name": "react-wheel-datetime",
+  "version": "0.1.0",
+  "description": "Accessible, iOS-style UIPickerView wheel date and time picker components for React and Next.js with Light & Dark mode support.",
+  "keywords": [
+    "react",
+    "nextjs",
+    "date-picker",
+    "time-picker",
+    "wheel-picker",
+    "ios-picker",
+    "drum-picker",
+    "uipickerview",
+    "tailwindcss",
+    "typescript",
+    "accessible"
+  ],
+  "homepage": "https://github.com/saadlarouchi/react-wheel-datetime#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saadlarouchi/react-wheel-datetime.git"
+  },
+  "bugs": {
+    "url": "https://github.com/saadlarouchi/react-wheel-datetime/issues"
+  },
+  "license": "MIT",
+  "author": "Saad Larouchi",
+  "sideEffects": [
+    "*.css"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\""
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0",
+    "tailwindcss": ">=3.4.0"
+  },
+  "peerDependenciesMeta": {
+    "tailwindcss": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

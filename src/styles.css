@@ -1,0 +1,62 @@
+/* Optional stylesheet for react-wheel-datetime.
+ * Provides CSS custom properties for Light & Dark themes, hidden scrollbars,
+ * and smooth popover entrance animations without extra Tailwind plugins.
+ */
+
+:root {
+  --rwd-bg: #ffffff;
+  --rwd-surface: #fafafa;
+  --rwd-band: rgba(241, 245, 249, 0.85);
+  --rwd-band-border: rgba(15, 23, 42, 0.06);
+  --rwd-border: #e2e8f0;
+  --rwd-text: #0f172a;
+  --rwd-text-muted: #64748b;
+  --rwd-accent: #0f766e;
+  --rwd-accent-soft: rgba(15, 118, 110, 0.1);
+  --rwd-shadow: 0 20px 50px rgba(15, 23, 42, 0.16);
+}
+
+.dark {
+  --rwd-bg: #0f172a;
+  --rwd-surface: #0b1220;
+  --rwd-band: rgba(30, 41, 59, 0.85);
+  --rwd-band-border: rgba(148, 163, 184, 0.16);
+  --rwd-border: #1e293b;
+  --rwd-text: #f1f5f9;
+  --rwd-text-muted: #94a3b8;
+  --rwd-accent: #5eead4;
+  --rwd-accent-soft: rgba(94, 234, 212, 0.12);
+  --rwd-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+}
+
+.rwd-wheel-column {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.rwd-wheel-column::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@keyframes rwdPopoverEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.rwd-popover-enter {
+  animation: rwdPopoverEnter 150ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rwd-popover-enter {
+    animation: none;
+  }
+}
